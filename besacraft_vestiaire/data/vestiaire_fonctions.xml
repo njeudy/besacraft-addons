@@ -6,6 +6,12 @@
         <field name="sequence">10</field>
         <field name="description">Flight, afterburner and energy; no fall damage while deployed; underwater thrust.</field>
     </record>
+    <record id="fonction_defense" model="besacraft.vestiaire.fonction">
+        <field name="code">defense</field>
+        <field name="name">Defences</field>
+        <field name="sequence">15</field>
+        <field name="description">Energy shield in the colour of the armour's glow, force field against hostiles, breathing underwater, fire, lightning and poison protection.</field>
+    </record>
     <record id="fonction_phares" model="besacraft.vestiaire.fonction">
         <field name="code">phares</field>
         <field name="name">Headlights</field>
