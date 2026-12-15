@@ -36,6 +36,12 @@
         <field name="sequence">40</field>
         <field name="description">Mob detector and health, targeting, Pokémon scan and tracker.</field>
     </record>
+    <record id="fonction_detecteur" model="besacraft.vestiaire.fonction">
+        <field name="code">detecteur</field>
+        <field name="name">Block detector</field>
+        <field name="sequence">45</field>
+        <field name="description">Finds the nearest ore, wood or block within 32 blocks, paid on the armour energy.</field>
+    </record>
     <record id="fonction_lunettes_create" model="besacraft.vestiaire.fonction">
         <field name="code">lunettes_create</field>
         <field name="name">Engineer's goggles</field>

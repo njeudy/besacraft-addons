@@ -1945,6 +1945,16 @@ msgid "Energy shield in the colour of the armour's glow, force field against hos
 msgstr "Bouclier d'énergie à la couleur du halo de l'armure, champ de force contre les méchants, respiration sous l'eau, protections contre le feu, la foudre et le poison."
 
 #. module: besacraft_vestiaire
+#: model:besacraft.vestiaire.fonction,name:besacraft_vestiaire.fonction_detecteur
+msgid "Block detector"
+msgstr "Détecteur de blocs"
+
+#. module: besacraft_vestiaire
+#: model:besacraft.vestiaire.fonction,description:besacraft_vestiaire.fonction_detecteur
+msgid "Finds the nearest ore, wood or block within 32 blocks, paid on the armour energy."
+msgstr "Trouve le minerai, le bois ou le bloc le plus proche dans un rayon de 32 blocs, payé sur l'énergie de l'armure."
+
+#. module: besacraft_vestiaire
 #: model:besacraft.vestiaire.fonction,name:besacraft_vestiaire.fonction_gyrophare
 msgid "Beacon"
 msgstr "Gyrophare"
